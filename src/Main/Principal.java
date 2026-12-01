@@ -34,6 +34,7 @@ Scanner lectura = null;
 				System.out.println("4--- RETIRO EN EFECTIVO");
 				System.out.println("5--- MOSTRAR INFORMACION DE TODOS LOS USUARIOS");
 				System.out.println("6--- SALIR");
+				System.out.println("7--- OPCION NUEVA PARA GITHUB");
 				
 				lectura = new Scanner(System.in);
 				menuPrin = lectura.nextInt();
