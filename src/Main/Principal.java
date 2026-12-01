@@ -35,7 +35,7 @@ Scanner lectura = null;
 				System.out.println("5--- MOSTRAR INFORMACION DE TODOS LOS USUARIOS");
 				System.out.println("6--- SALIR");
 				System.out.println("7--- OPCION NUEVA PARA GITHUB");
-				
+				System.out.println("8--- OPCION PARA RAMA DESARROLLO");
 				lectura = new Scanner(System.in);
 				menuPrin = lectura.nextInt();
 				
